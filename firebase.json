@@ -1,0 +1,26 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "README.md",
+      "zaloha/**",
+      "claude-verze/**",
+      "**/.*",
+      "**/node_modules/**",
+      "aplikace/**"
+    ],
+    "headers": [
+      {
+        "source": "**/*.@(jpg|png|webp|mp4)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=604800"
+          }
+        ]
+      }
+    ]
+  }
+}

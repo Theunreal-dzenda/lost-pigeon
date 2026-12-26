@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lost Pigeon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#" onclick="document.getElementById('hero').scrollIntoView({behavior:'smooth'})">
+      <img src="img/logo.png" alt="" width="40" height="40">
+      Lost Pigeon
+    </a>
+    <a class="navlink" href="#" onclick="setTimeout(()=>document.getElementById('app').scrollIntoView({behavior:'smooth'}),0)">Hry</a>
+  </div>
+</nav>
+
+<section class="hero" id="hero">
+  <video id="reel" autoplay muted loop playsinline preload="metadata"></video>
+  <div class="hero-fallback" id="heroFallback">
+<svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><radialGradient id="glow" cx=".72" cy=".22" r=".6"><stop offset="0" stop-color="#2b2b2b"/><stop offset="1" stop-color="#000"/></radialGradient>
+<g id="sit"><ellipse cx="0" cy="-8" rx="13" ry="8.5" fill="#fff"/><circle cx="10" cy="-17" r="5.5" fill="#fff"/><path d="M15 -18l6 1.6-6 1.6z" fill="#fff"/><path d="M-11 -10l-12 7 13-1z" fill="#fff"/><circle cx="11.5" cy="-18" r="1.2" fill="#000"/></g>
+<g id="fly"><path class="flap" d="M0 0c8-16 22-22 34-10-12-3-22 2-34 10z" fill="#fff"/><path d="M-10 2c12-5 32-6 46 0-5 6-18 8-27 6l-7 7-2-7c-5 0-8-2-10-6z" fill="#fff"/></g></defs>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<circle cx="663" cy="154" r="1.6" fill="#fff" opacity="0.25"/>
+<circle cx="148" cy="548" r="0.8" fill="#fff" opacity="0.6"/>
+<circle cx="1193" cy="59" r="1" fill="#fff" opacity="0.25"/>
+<circle cx="176" cy="444" r="1.6" fill="#fff" opacity="0.25"/>
+<circle cx="492" cy="92" r="1.6" fill="#fff" opacity="0.25"/>
+<circle cx="1158" cy="126" r="1" fill="#fff" opacity="0.25"/>
+<circle cx="1181" cy="599" r="1.6" fill="#fff" opacity="0.25"/>
+<circle cx="452" cy="47" r="1" fill="#fff" opacity="0.6"/>
+<circle cx="858" cy="147" r="0.8" fill="#fff" opacity="0.6"/>
+<circle cx="1147" cy="185" r="0.8" fill="#fff" opacity="0.4"/>
+<circle cx="762" cy="99" r="0.8" fill="#fff" opacity="0.25"/>
+<circle cx="1267" cy="210" r="1.6" fill="#fff" opacity="0.8"/>
+<circle cx="1591" cy="321" r="1.6" fill="#fff" opacity="0.8"/>
+<circle cx="740" cy="306" r="1" fill="#fff" opacity="0.4"/>
+<circle cx="1431" cy="249" r="0.8" fill="#fff" opacity="0.6"/>
+<circle cx="1075" cy="506" r="1.2" fill="#fff" opacity="0.8"/>
+<circle cx="589" cy="74" r="0.8" fill="#fff" opacity="0.8"/>
+<circle cx="337" cy="350" r="1" fill="#fff" opacity="0.8"/>
+<circle cx="863" cy="40" r="0.8" fill="#fff" opacity="0.6"/>
+<circle cx="696" cy="358" r="1.6" fill="#fff" opacity="0.8"/>
+<circle cx="140" cy="95" r="1.2" fill="#fff" opacity="0.8"/>
+<circle cx="1427" cy="66" r="0.8" fill="#fff" opacity="0.6"/>
+<circle cx="1325" cy="591" r="1.6" fill="#fff" opacity="0.6"/>
+<circle cx="1467" cy="395" r="1.2" fill="#fff" opacity="0.25"/>
+<circle cx="945" cy="363" r="1" fill="#fff" opacity="0.25"/>
+<circle cx="1011" cy="60" r="1" fill="#fff" opacity="0.6"/>
+<circle cx="264" cy="253" r="1.6" fill="#fff" opacity="0.8"/>
+<circle cx="1016" cy="82" r="1" fill="#fff" opacity="0.8"/>
+<circle cx="822" cy="562" r="1.2" fill="#fff" opacity="0.4"/>
+<circle cx="881" cy="563" r="1.2" fill="#fff" opacity="0.8"/>
+<circle cx="734" cy="389" r="1" fill="#fff" opacity="0.4"/>
+<circle cx="169" cy="180" r="1" fill="#fff" opacity="0.4"/>
+<circle cx="1348" cy="238" r="0.8" fill="#fff" opacity="0.8"/>
+<circle cx="1206" cy="186" r="1.2" fill="#fff" opacity="0.6"/>
+<circle cx="8" cy="149" r="1.6" fill="#fff" opacity="0.6"/>
+<circle cx="1248" cy="579" r="1.2" fill="#fff" opacity="0.4"/>
+<circle cx="1414" cy="527" r="0.8" fill="#fff" opacity="0.8"/>
+<circle cx="1597" cy="572" r="1.6" fill="#fff" opacity="0.8"/>
+<circle cx="817" cy="403" r="0.8" fill="#fff" opacity="0.8"/>
+<circle cx="1299" cy="410" r="0.8" fill="#fff" opacity="0.4"/>
+<circle cx="137" cy="213" r="1.6" fill="#fff" opacity="0.4"/>
+<circle cx="225" cy="348" r="0.8" fill="#fff" opacity="0.25"/>
+<circle cx="0" cy="580" r="1" fill="#fff" opacity="0.25"/>
+<circle cx="744" cy="26" r="0.8" fill="#fff" opacity="0.4"/>
+<circle cx="1257" cy="385" r="1" fill="#fff" opacity="0.6"/>
+<circle cx="711" cy="616" r="1.2" fill="#fff" opacity="0.8"/>
+<circle cx="251" cy="118" r="1.6" fill="#fff" opacity="0.8"/>
+<circle cx="983" cy="495" r="1.2" fill="#fff" opacity="0.25"/>
+<circle cx="295" cy="104" r="1.2" fill="#fff" opacity="0.6"/>
+<circle cx="980" cy="165" r="0.8" fill="#fff" opacity="0.4"/>
+<circle cx="1081" cy="370" r="1" fill="#fff" opacity="0.25"/>
+<circle cx="1552" cy="540" r="1.2" fill="#fff" opacity="0.25"/>
+<circle cx="1425" cy="267" r="1.2" fill="#fff" opacity="0.4"/>
+<circle cx="728" cy="228" r="1.2" fill="#fff" opacity="0.4"/>
+<circle cx="1255" cy="199" r="1" fill="#fff" opacity="0.8"/>
+<circle cx="1515" cy="232" r="1" fill="#fff" opacity="0.8"/>
+<circle cx="728" cy="29" r="0.8" fill="#fff" opacity="0.6"/>
+<circle cx="967" cy="265" r="1" fill="#fff" opacity="0.6"/>
+<circle cx="915" cy="357" r="1.2" fill="#fff" opacity="0.25"/>
+<circle cx="451" cy="104" r="1" fill="#fff" opacity="0.8"/>
+<circle cx="402" cy="345" r="1" fill="#fff" opacity="0.8"/>
+<circle cx="1278" cy="1" r="1.6" fill="#fff" opacity="0.6"/>
+<circle cx="1317" cy="86" r="0.8" fill="#fff" opacity="0.8"/>
+<circle cx="1457" cy="204" r="1.6" fill="#fff" opacity="0.4"/>
+<circle cx="888" cy="340" r="0.8" fill="#fff" opacity="0.8"/>
+<circle cx="948" cy="411" r="0.8" fill="#fff" opacity="0.4"/>
+<circle cx="348" cy="130" r="0.8" fill="#fff" opacity="0.4"/>
+<circle cx="1209" cy="476" r="1" fill="#fff" opacity="0.8"/>
+<circle cx="1346" cy="358" r="1" fill="#fff" opacity="0.4"/>
+<circle cx="43" cy="14" r="0.8" fill="#fff" opacity="0.4"/>
+<circle cx="1330" cy="470" r="70" fill="none" stroke="#fff" stroke-width="5"/>
+<path d="M880 178 Q1065.0 20 1250 -20" fill="none" stroke="#ffffff" stroke-width="6"/>
+<path d="M1150 160 Q1305.0 20 1460 -20" fill="none" stroke="#ffffff" stroke-width="6"/>
+<path d="M1420 196 Q1560.0 120 1700 80" fill="none" stroke="#ffffff" stroke-width="6"/>
+<path d="M232 548 C192 668 120 740 -20 760" fill="none" stroke="#ffffff" stroke-width="6"/>
+<path d="M338 538 C298 658 120 830 -20 850" fill="none" stroke="#ffffff" stroke-width="6"/>
+<path d="M452 556 C412 676 120 920 -20 940" fill="none" stroke="#ffffff" stroke-width="6"/>
+<path d="M232 548 C459 568 718 438 880 178" fill="none" stroke="#ffffff" stroke-width="6"/>
+<path d="M338 538 C622 558 947 420 1150 160" fill="none" stroke="#ffffff" stroke-width="6"/>
+<path d="M452 556 C791 576 1178 456 1420 196" fill="none" stroke="#ffffff" stroke-width="6"/>
+<rect x="1124" y="160" width="52" height="760" fill="#fff"/>
+<path d="M856 186 L1446 214 L1446 246 L856 218z" fill="#fff"/>
+<g fill="#fff"><ellipse cx="880" cy="172" rx="17" ry="8"/><ellipse cx="880" cy="184" rx="13" ry="6"/><ellipse cx="880" cy="194" rx="13" ry="6"/><rect x="872" y="178" width="16" height="30"/></g>
+<g fill="#fff"><ellipse cx="1150" cy="154" rx="17" ry="8"/><ellipse cx="1150" cy="166" rx="13" ry="6"/><ellipse cx="1150" cy="176" rx="13" ry="6"/><rect x="1142" y="160" width="16" height="30"/></g>
+<g fill="#fff"><ellipse cx="1420" cy="190" rx="17" ry="8"/><ellipse cx="1420" cy="202" rx="13" ry="6"/><ellipse cx="1420" cy="212" rx="13" ry="6"/><rect x="1412" y="196" width="16" height="30"/></g>
+<rect x="322" y="546" width="32" height="380" fill="#fff"/>
+<path d="M216 566 L466 580 L466 600 L216 586z" fill="#fff"/>
+<g fill="#fff"><ellipse cx="232" cy="544" rx="11" ry="5"/><ellipse cx="232" cy="553" rx="8" ry="4"/><rect x="227" y="548" width="10" height="22"/></g>
+<g fill="#fff"><ellipse cx="338" cy="534" rx="11" ry="5"/><ellipse cx="338" cy="543" rx="8" ry="4"/><rect x="333" y="538" width="10" height="22"/></g>
+<g fill="#fff"><ellipse cx="452" cy="552" rx="11" ry="5"/><ellipse cx="452" cy="561" rx="8" ry="4"/><rect x="447" y="556" width="10" height="22"/></g>
+<use href="#sit" transform="translate(441 524) scale(0.90 0.90)"/>
+<use href="#sit" transform="translate(525 493) scale(0.96 0.96)"/>
+<use href="#sit" transform="translate(817 432) scale(1.02 1.02)"/>
+<use href="#sit" transform="translate(883 395) scale(-1.06 1.06)"/>
+<use href="#sit" transform="translate(942 489) scale(0.98 0.98)"/>
+<use href="#sit" transform="translate(772 316) scale(1.15 1.15)"/>
+<use href="#sit" transform="translate(1187 379) scale(-1.11 1.11)"/>
+<rect x="0" y="880" width="1600" height="8" fill="#fff"/>
+<g class="pg" style="animation-duration:28s;animation-delay:-6s"><use href="#fly" x="0" y="330"/></g>
+</svg>
+  </div>
+  <div class="hero-shade"></div>
+  <div class="hero-text">
+    <h1 class="studio">Lost Pigeon</h1>
+    <p>Nezávislé herní studio</p>
+    <a class="scroll" href="#" onclick="document.getElementById('app').scrollIntoView({behavior:'smooth'});return false;">Naše hry ↓</a>
+  </div>
+</section>
+
+<main id="app"></main>
+
+<footer><div class="wrap"><span>© 2026 Lost Pigeon</span><a href="#" onclick="document.getElementById('hero').scrollIntoView({behavior:'smooth'});return false;">Nahoru ↑</a></div></footer>
+<script src="games.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
